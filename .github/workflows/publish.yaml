@@ -45,7 +45,7 @@ jobs:
           fi
 
           if [[ ! "$TAG" =~ ^[a-zA-Z0-9_][a-zA-Z0-9_.-]{0,127}$ ]]; then
-            echo "::error::Invalid Docker image tag."
+            echo "::error::Image tag must be 1–128 characters, contain only letters, digits, underscores, periods, or hyphens, and must not start with a period or hyphen."
             exit 1
           fi
 
